@@ -1,0 +1,5 @@
+{
+  "name": "BioDuel AI",
+  "description": "A high-stakes, split-screen local multiplayer quiz game focused on NCERT Class 11 & 12 Biology, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
